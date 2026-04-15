@@ -1,0 +1,29 @@
+# Tooling metadata
+.claude/
+.opencode/
+.opencode.backup/
+.gemini/
+.serena/
+plans/
+repomix-output.xml
+.repomixignore
+
+# Project meta (not part of the Terraform module)
+AGENTS.md
+CLAUDE.md
+release-manifest.json
+
+# OS
+.DS_Store
+
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
